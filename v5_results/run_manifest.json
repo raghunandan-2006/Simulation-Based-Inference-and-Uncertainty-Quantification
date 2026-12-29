@@ -1,0 +1,30 @@
+{
+  "run_id": "7278a1a64b11234d5104",
+  "kind": "adaptive_conformal",
+  "config": {
+    "seeds": [
+      421,
+      537,
+      659
+    ],
+    "n_train": 18000,
+    "n_cal": 4000,
+    "n_test": 2000,
+    "n_time": 24,
+    "epochs": 34,
+    "device": "cpu"
+  },
+  "summary": {
+    "rows": 108,
+    "heldout_cases": 36000,
+    "elapsed_sec": 16.417
+  },
+  "artifacts": {
+    "adaptive_calibration.png": "eb220a2279cedcbb3c6e191ae33ac5f97a5304f5b30c3d3624f65b73a385afe1",
+    "inference_model.npz": "f9e7f4e05416b655f410bd88540346989b7b546d001db7535715cd1890679673",
+    "learning_curves.csv": "2dbe5024c26f58146deefd8dc4e20a286dacfbcfd01f50b50d2645b2c7372d34",
+    "research_metrics.csv": "a6aedbef0b870ed198afbc82d909b34a1c42a164e2e9936b4e58a71c6c79a9c9",
+    "research_summary.csv": "d203549fe854ac2c2d1dcd12eee26d5666e1cd4c5413158ee4977c0bddb65f1a"
+  },
+  "python": "3.12.16"
+}

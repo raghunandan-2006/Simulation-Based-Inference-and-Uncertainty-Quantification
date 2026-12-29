@@ -1,0 +1,11 @@
+{
+  "config_sha256": "abfce5535a7c2a1e4626c8283e7cc22b411006a0962554f5ddeae32bd01990b2",
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "elapsed_seconds": 40.065,
+  "prediction_rows": 240,
+  "posterior_rows": 60,
+  "device": "CPU",
+  "checks": "finite metrics, valid coverage, independent random streams and config validation"
+}

@@ -1,0 +1,56 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: scientific-inference-lab
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: scientific-inference-lab
+  template:
+    metadata:
+      labels:
+        app: scientific-inference-lab
+    spec:
+      securityContext:
+        runAsNonRoot: true
+      containers:
+        - name: api
+          image: scientific-inference-lab:5.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          securityContext:
+            runAsUser: 1000
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            requests:
+              cpu: 250m
+              memory: 256Mi
+            limits:
+              cpu: "2"
+              memory: 1Gi
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 15
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: scientific-inference-lab
+spec:
+  type: ClusterIP
+  selector:
+    app: scientific-inference-lab
+  ports:
+    - port: 8000
+      targetPort: 8000

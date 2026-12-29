@@ -1,0 +1,35 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_conformal_order_and_bounds (test_core.CoreTests.test_conformal_order_and_bounds) ... ok
+test_forward_limit (test_core.CoreTests.test_forward_limit) ... ok
+test_invalid_config_rejected (test_core.CoreTests.test_invalid_config_rejected) ... ok
+test_missing_features_include_mask (test_core.CoreTests.test_missing_features_include_mask) ... ok
+test_posterior_normalization (test_core.CoreTests.test_posterior_normalization) ... ok
+test_simulator_reproducible_and_prior_bounded (test_core.CoreTests.test_simulator_reproducible_and_prior_bounded) ... ok
+test_small_calibration_conservative (test_core.CoreTests.test_small_calibration_conservative) ... ok
+test_smoke_run (test_core.CoreTests.test_smoke_run) ... /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (10) reached and the optimization hasn't converged yet.
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (10) reached and the optimization hasn't converged yet.
+  warnings.warn(
+ok
+test_wilson_interval (test_core.CoreTests.test_wilson_interval) ... ok
+test_api (test_v5.V5Tests.test_api) ... ok
+test_manifest_tamper (test_v5.V5Tests.test_manifest_tamper) ... ok
+test_network_learns_simple_task (test_v5.V5Tests.test_network_learns_simple_task) ... ok
+test_training_and_portable_model (test_v5.V5Tests.test_training_and_portable_model) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.776s
+
+OK
+{
+  "config_sha256": "4b5d3594f68518a4e5e001d89881f8ab7a4d6f05d4bb7fa5dfe0919f05ea658d",
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "elapsed_seconds": 1.62,
+  "prediction_rows": 80,
+  "posterior_rows": 20,
+  "device": "CPU",
+  "checks": "finite metrics, valid coverage, independent random streams and config validation"
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "d6b7cd60421d8c8c73ef",
+  "kind": "batch_throughput",
+  "config": {
+    "counts": [
+      1000,
+      10000,
+      50000,
+      100000
+    ],
+    "repeats": 3
+  },
+  "summary": {
+    "max_rows": 100000,
+    "batch_consistency": true
+  },
+  "artifacts": {
+    "throughput.csv": "04e3c5307a7b26840ea62d22b5baedacd31934eda7417f342b78036b926dfa31"
+  },
+  "python": "3.12.16"
+}

@@ -1,0 +1,16 @@
+{
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "n_train": 4500,
+  "n_calibration": 800,
+  "n_test": 250,
+  "n_library": 18000,
+  "n_posterior_cases": 40,
+  "abc_k": 120,
+  "n_time": 25,
+  "forest_trees": 80,
+  "mlp_max_iter": 250
+}

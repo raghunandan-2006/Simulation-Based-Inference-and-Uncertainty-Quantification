@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+results/
+*.egg-info/
+.env
+.DS_Store
+build/
+dist/
+ci_results/
+ci_v5/
+*.sqlite-wal
+*.sqlite-shm

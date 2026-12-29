@@ -1,0 +1,27 @@
+{
+  "scope": "single local uvicorn process, example requests only",
+  "results": [
+    {
+      "concurrency": 1,
+      "requests": 30,
+      "successful": 30,
+      "status_codes": {
+        "200": 30
+      },
+      "median_ms": 4.98966550003388,
+      "p95_ms": 10.75733370000762,
+      "requests_per_sec": 166.13224507707625
+    },
+    {
+      "concurrency": 4,
+      "requests": 30,
+      "successful": 30,
+      "status_codes": {
+        "200": 30
+      },
+      "median_ms": 18.77282999998897,
+      "p95_ms": 42.132195750014,
+      "requests_per_sec": 111.13915687144943
+    }
+  ]
+}

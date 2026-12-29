@@ -1,0 +1,1 @@
+{"seeds":[73],"n_train":180,"n_calibration":60,"n_test":30,"n_library":300,"n_posterior_cases":3,"abc_k":15,"n_time":10,"forest_trees":5,"mlp_max_iter":10}

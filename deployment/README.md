@@ -1,0 +1,3 @@
+# Deployment (templates; not executed on Docker or Kubernetes)
+Build the local image: `docker build -t scientific-inference-lab:5.0.0 .` then run `docker run --rm -p 127.0.0.1:8000:8000 scientific-inference-lab:5.0.0`. Open http://127.0.0.1:8000 and /health.
+The Kubernetes manifest uses a local image name; provide the image in your cluster's registry and replace the image reference with a verified tag/digest. Apply the manifest in a test namespace and port-forward the ClusterIP service. Validate probes, CPU/memory limits, and load before any external access. No publicly exposed ingress is configured. The default image is CPU-only. GPU research runs use the optional CuPy backend on a separately configured CUDA host.
